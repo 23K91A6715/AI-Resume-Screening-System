@@ -21,7 +21,7 @@ function App() {
       formData.append("resume", resume);
 
       const uploadResponse = await fetch(
-        "http://127.0.0.1:5000/upload",
+        "https://ai-resume-screening-system-tb09.onrender.com/upload",
         {
           method: "POST",
           body: formData,
@@ -31,7 +31,7 @@ function App() {
       const uploadData = await uploadResponse.json();
 
       const matchResponse = await fetch(
-        "http://127.0.0.1:5000/match",
+        "https://ai-resume-screening-system-tb09.onrender.com/match",
         {
           method: "POST",
           headers: {
